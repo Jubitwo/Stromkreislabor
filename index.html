@@ -23,28 +23,27 @@ main{max-width:1180px;margin:auto;padding:34px 24px 72px}.page{animation:appear 
 </style>
 
 
+
+
 <style id="lernoptik">
 /* ===== Lernoptik „Karoheft“ v1 – gemeinsame Gestaltung aller Lernseiten (Mathe & Physik) =====
    Farbe hat Bedeutung, auf jeder Seite gleich:
    Blau   = das, was du veränderst (Regler, Eingabe, das passende Teil im Bild)
    Orange = das, was sich dadurch ändert (Ergebnis, Textmarker)
    Grün = richtig · Rot = noch nicht richtig · Gelb = Merke
-   Schrift: Lexend (für flüssiges Lesen entwickelt). */
+   Schrift: Lexend (für flüssiges Lesen entwickelt).
+   Immer hell wie ein Heft – auch wenn das Gerät auf Dunkelmodus steht (Bilder und Kästen der Seiten sind für hell gebaut). */
 @font-face{font-family:"Lexend";src:url("lernoptik/lexend-regular.woff") format("woff");font-weight:300 449;font-display:swap}
 @font-face{font-family:"Lexend";src:url("lernoptik/lexend-medium.woff") format("woff");font-weight:450 599;font-display:swap}
 @font-face{font-family:"Lexend";src:url("lernoptik/lexend-bold.woff") format("woff");font-weight:600 900;font-display:swap}
-:root{
+:root{color-scheme:light!important;
   --lo-papier:#f5f8fc; --lo-karo:#dfe7f1; --lo-karte:#ffffff; --lo-tinte:#17212e; --lo-grau:#526173; --lo-linie:#c9d5e2;
-  --lo-blau:#1d5bd8; --lo-blau-hell:#e6eeff; --lo-orange:#e06d06; --lo-orange-hell:#fff0e0; --lo-marker:#ffd6a3;
-  --lo-gruen:#16804c; --lo-gruen-hell:#e1f3e9; --lo-rot:#c4322b; --lo-rot-hell:#fce8e5; --lo-gelb:#ffe27a; --lo-gelb-hell:#fff7d6;
+  --lo-blau:#1d5bd8; --lo-blau-hell:#e6eeff; --lo-orange:#e06d06; --lo-orange-text:#a64a00; --lo-orange-hell:#fff0e0; --lo-marker:#ffd6a3;
+  --lo-gruen:#116b3f; --lo-gruen-hell:#e1f3e9; --lo-rot:#c4322b; --lo-rot-hell:#fce8e5; --lo-gelb:#ffe27a; --lo-gelb-hell:#fff7d6;
   --lo-schrift:"Lexend","Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
   --lo-r-klein:8px; --lo-r:14px;
   --lo-karo-muster:linear-gradient(var(--lo-karo) 1px,transparent 1px),linear-gradient(90deg,var(--lo-karo) 1px,transparent 1px);
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --lo-papier:#111821; --lo-karo:#1a2430; --lo-karte:#18212c; --lo-tinte:#e8eef5; --lo-grau:#9fb0c2; --lo-linie:#2d3b4b;
-  --lo-blau:#7aa7ff; --lo-blau-hell:#1a2a47; --lo-orange:#ffa24d; --lo-orange-hell:#3a2512; --lo-marker:#6b3e12;
-  --lo-gruen:#5fd39a; --lo-gruen-hell:#143223; --lo-rot:#ff8a7e; --lo-rot-hell:#3d1c19; --lo-gelb:#8a7420; --lo-gelb-hell:#2e2810;}}
 
 /* --- Schrift: eine Familie für alles, Zahlen gleich breit --- */
 body,button,input,select,textarea{font-family:var(--lo-schrift)}
@@ -81,7 +80,7 @@ input[type=number]:focus,input[type=text]:focus,input:not([type]):focus,select:f
 /* --- Bausteine, die jede Seite nutzen kann --- */
 .lo-merke{background:var(--lo-gelb-hell);border-left:6px solid var(--lo-gelb);border-radius:var(--lo-r-klein);padding:12px 16px}
 .lo-du{color:var(--lo-blau);font-weight:700}
-.lo-folge{color:var(--lo-orange);font-weight:700}
+.lo-folge{color:var(--lo-orange-text);font-weight:700}
 
 /* --- Tabellen: auf dem Handy als Karten (Spaltenname über dem Wert) --- */
 @media (max-width:600px){
