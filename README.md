@@ -7,7 +7,7 @@ Interaktive Lernumgebung zum Verstehen, Bauen und Erproben elektrischer Stromkre
 ## Bereiche
 
 
-Lernen, Stromkreis-Labor, Experimente, Aufgaben, Abschlusstest und Strom im Alltag.
+Lernen (9 Kapitel mit Fotos von Wikimedia Commons), Stromkreis-Labor, Experimente, Aufgaben, Abschlusstest. Bildnachweise siehe Seite „Bildnachweise“ und [docs/README.md](./docs/README.md).
 
 
 ## Online öffnen
